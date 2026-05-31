@@ -1,0 +1,117 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# ============================
+# Sekrety / konfiguracja lokalna
+# ============================
+.env
+.env.*
+!.env.example
+*.local
+secrets.*
+credentials.*
+
+# ============================
+# Pliki wyjściowe generowane runtime
+# ============================
+output/
+outputs/
+generated/
+reports/
+*.pdf
+*.xlsx
+*.csv
+!docs/**/*.csv
+!tests/**/*.csv
+!examples/**/*.csv
+
+# Logi
+*.log
+logs/
+
+# ============================
+# IDE
+# ============================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# ============================
+# System operacyjny
+# ============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
